@@ -1,0 +1,56 @@
+
+*{margin: 0;
+padding: 0;
+border-collapse: collapse;
+}
+
+
+h1{
+  text-align: center;
+  width: 200px;
+  color: rgb(241, 196, 15);
+}
+
+p{
+  text-align: center;
+  color: rgb(0, 0, 0);
+}
+
+.contenedor-grande{
+  width: 200px;
+  background-color: rgb(4, 83, 25);
+  margin-inline: auto;
+  display: block;
+  border-radius: 20px;
+  padding-left: 80px;
+  padding-top: 80px;
+  margin-top: 9%;
+  padding-right: 80px;
+  padding-bottom: 10px;
+}
+
+input{
+display: block;
+margin-inline:auto;
+}
+
+#resultat{
+  color:black;
+  margin-top:20px ;
+}
+
+.botones-operacion{
+text-align: center;
+}
+
+button{
+  width: 30px;
+  height: 50px;
+  background-color: #3d3838;
+  color: #fae100;
+
+}
+
+.autor{
+color: #000;
+}
